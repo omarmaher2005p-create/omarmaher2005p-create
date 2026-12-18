@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./pipeline.svg?portrait=ankara" width="100%" alt="Omar Sherif — DevOps Engineer in Ankara, Türkiye" />
+  <img src="./pipeline.svg?theme=waves" width="100%" alt="Omar Sherif" />
 </p>
 
-<h3 align="center">Software Engineering Student at OSTİM Technical University</h3>
-<p align="center">Ankara, Türkiye</p>
+<h3 align="center">DevOps Engineer</h3>
+<p align="center">Software Engineering Student at OSTİM Technical University · Ankara, Türkiye</p>
 
 <h3 align="center">DevOps Skills</h3>
 <p align="center">
