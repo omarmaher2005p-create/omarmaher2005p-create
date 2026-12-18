@@ -1,25 +1,33 @@
-# Hi, I'm Omar Sherif 👋
+<p align="center">
+  <img src="./pipeline.svg" width="100%" alt="Omar Sherif — DevOps student. Test, build, then check the running container on /up." />
+</p>
 
-I'm a DevOps student interested in what happens between a Git push and a running application. I build CI pipelines and test containers on Linux.
+<p align="center">
+  <strong>I build CI pipelines and test what happens after the container starts.</strong>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/omersherif404) · [OpenWA deployment guide](https://github.com/omarmaher2005p-create/openwa-docker-deployment)
+<p align="center">
+  <a href="https://www.linkedin.com/in/omersherif404">LinkedIn ↗</a> &nbsp; · &nbsp;
+  <a href="https://github.com/omarmaher2005p-create/openwa-docker-deployment">OpenWA deployment guide ↗</a>
+</p>
 
-## Projects
+## My toolkit
 
-### Laravel CI with GitHub Actions
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,bash,git,githubactions,docker,php,laravel,mysql&amp;theme=dark" width="470" alt="Linux, Bash, Git, GitHub Actions, Docker, PHP, Laravel and MySQL" />
+</p>
 
-I built a two-job pipeline for a team project. The first job runs PHPUnit against an in-memory SQLite database. Once the tests pass, the second job builds a Docker image, starts a container and checks that Laravel returns HTTP 200 on `/up`.
+<p align="center">Currently learning &nbsp; <code>Kubernetes</code> &nbsp; <code>AWS</code></p>
 
-| What I investigated | What I changed | Result |
-| --- | --- | --- |
-| Missing test data | Traced failures to missing Laravel seeders and restored them | All 53 feature tests passed locally |
-| Repeated Docker builds | Enabled Buildx layer caching in GitHub Actions | Docker job time fell from 80s to 48s in a warm-cache run |
+## Laravel CI in practice
 
-### [OpenWA deployment with Docker Compose](https://github.com/omarmaher2005p-create/openwa-docker-deployment)
+On a team project, I built a GitHub Actions workflow that runs PHPUnit with SQLite, builds a Docker image, then checks for HTTP 200 on `/up`.
+
+| 🧪 Testing | ⚡ Docker builds | 💚 Container health |
+| :--- | :--- | :--- |
+| **53 / 53 passed** | **80s → 48s** | **HTTP 200** |
+| Restoring missing seeders fixed 24 failing feature tests locally. | The Docker job took 40% less time in a warm-cache run with Buildx. | A retry loop gives Apache time to start and captures logs if the check fails. |
+
+## [OpenWA on Docker Compose ↗](https://github.com/omarmaher2005p-create/openwa-docker-deployment)
 
 I documented how to run the OpenWA WhatsApp API Gateway with Docker Compose and troubleshoot deployment issues.
-
-## Tools and learning
-
-**Working with** · Linux, Bash, Git, Docker, Docker Compose, GitHub Actions  
-**Learning** · Kubernetes and AWS
