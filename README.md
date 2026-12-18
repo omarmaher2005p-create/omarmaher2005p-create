@@ -2,11 +2,10 @@
   <img src="https://github.com/omarmaher2005p-create/omarmaher2005p-create/raw/ad4edeb88f084d9cad187bfcdf92093dd13afb43/pipeline.svg" width="100%" alt="Omar Sherif" />
 </p>
 
-<h3 align="center">DevOps Engineer</h3>
-<p align="center">Software Engineering Student at OSTİM Technical University · Ankara, Türkiye</p>
+### About Me
 
-<h3 align="center">DevOps Skills</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,bash,git,docker,kubernetes,aws&amp;theme=dark" width="360" alt="Linux, Bash, Git, Docker, Kubernetes and AWS" />
-</p>
-<p align="center">Linux · Bash · Git · Docker &nbsp; | &nbsp; Learning Kubernetes and AWS</p>
+- 🎓 I study **Software Engineering** at **OSTİM Technical University** in Ankara, Türkiye.
+- 💻 I’m **Omar Sherif**, a **DevOps Engineer** focused on Linux and container automation.
+- ⚙️ I use **Bash**, **Git** and **Docker** to automate everyday development tasks.
+- 🚀 I’m learning how to run applications on **Kubernetes** and **AWS**.
+- 📫 Connect with me on [**LinkedIn**](https://www.linkedin.com/in/omersherif404).
