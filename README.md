@@ -1,7 +1,4 @@
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/922933fe-e8c2-435d-8f39-90cfb490d043" width="100%" alt="Omar Sherif" />
-</p>
-
+\
 ### About Me
 
 -  I study **Software Engineering** at **OSTİM Technical University** in Ankara, Türkiye.
