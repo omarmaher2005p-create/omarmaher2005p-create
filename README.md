@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/omarmaher2005p-create/omarmaher2005p-create/raw/ad4edeb88f084d9cad187bfcdf92093dd13afb43/pipeline.svg" width="100%" alt="Omar Sherif" />
+  <img src="https://github.com/user-attachments/assets/922933fe-e8c2-435d-8f39-90cfb490d043" width="100%" alt="Omar Sherif" />
 </p>
 
 ### About Me
