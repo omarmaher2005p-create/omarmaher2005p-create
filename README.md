@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./pipeline.svg?theme=waves" width="100%" alt="Omar Sherif" />
+  <img src="https://github.com/omarmaher2005p-create/omarmaher2005p-create/raw/ad4edeb88f084d9cad187bfcdf92093dd13afb43/pipeline.svg" width="100%" alt="Omar Sherif" />
 </p>
 
 <h3 align="center">DevOps Engineer</h3>
