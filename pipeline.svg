@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<title>Omar Sherif · DevOps student · Test, build and check HTTP health</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#081426"/><stop offset="1" stop-color="#192448"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.35" fill="#769bd0" opacity=".29"/></pattern>
+<style>text{font-family:Arial,sans-serif;fill:#f4fbff}.mono{font-family:monospace;font-weight:bold;letter-spacing:2px}.flow{stroke-dasharray:7 13;animation:move 2s linear infinite}@keyframes move{to{stroke-dashoffset:-40}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}</style>
+</defs>
+<rect width="1200" height="320" rx="26" fill="url(#bg)"/>
+<rect x="515" width="675" height="320" rx="24" fill="url(#dots)"/>
+<g transform="translate(58 0)">
+<path d="M0 63l10 9-10 9m18 0h14" fill="none" stroke="#60f3cf" stroke-width="4"/>
+<text x="52" y="80" class="mono" font-size="20" style="fill:#60f3cf">DEVOPS STUDENT</text>
+<text y="177" font-size="81" font-weight="bold" letter-spacing="-4">Omar Sherif<tspan fill="#60f3cf">.</tspan></text>
+<text y="235" font-size="26" style="fill:#bbcde6">Linux   ·   Containers   ·   CI automation</text>
+</g>
+<path d="M593 143H1110" stroke="#34567d" stroke-width="5"/>
+<path d="M593 143H1110" class="flow" stroke="#7af8de" stroke-width="4"/>
+<g transform="translate(642 135)">
+<path d="M-78 0v19l78 44 78-44V0" fill="#0b132a" stroke="#63f5cf" stroke-width="2"/>
+<path d="M-78 0L0-45 78 0 0 45Z" fill="#213259" stroke="#63f5cf" stroke-width="3"/>
+<path d="M-60 0L0-34 60 0 0 34Z" fill="#63f5cf" opacity=".13"/>
+<g stroke="#63f5cf" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="#101c37" transform="translate(0 -26)"><circle r="32"/><path d="M-15 0l10 11 21-23" fill="none"/></g>
+<text y="112" text-anchor="middle" class="mono" font-size="21" style="fill:#63f5cf">TEST</text></g>
+<g transform="translate(853 135)">
+<path d="M-78 0v19l78 44 78-44V0" fill="#0b132a" stroke="#b59aff" stroke-width="2"/>
+<path d="M-78 0L0-45 78 0 0 45Z" fill="#213259" stroke="#b59aff" stroke-width="3"/>
+<path d="M-60 0L0-34 60 0 0 34Z" fill="#b59aff" opacity=".13"/>
+<g stroke="#b59aff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="#101c37" transform="translate(0 -26)"><path d="M0-35l32 17v36L0 35l-32-17v-36z M-32-18L0 0l32-18 M0 0v35"/></g>
+<text y="112" text-anchor="middle" class="mono" font-size="21" style="fill:#b59aff">BUILD</text></g>
+<g transform="translate(1064 135)">
+<path d="M-78 0v19l78 44 78-44V0" fill="#0b132a" stroke="#66ccff" stroke-width="2"/>
+<path d="M-78 0L0-45 78 0 0 45Z" fill="#213259" stroke="#66ccff" stroke-width="3"/>
+<path d="M-60 0L0-34 60 0 0 34Z" fill="#66ccff" opacity=".13"/>
+<g stroke="#66ccff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="#101c37" transform="translate(0 -26)"><rect x="-36" y="-28" width="72" height="56" rx="10"/><path d="M-25 2h12l8-15 11 27 9-12h10" fill="none"/></g>
+<text y="112" text-anchor="middle" class="mono" font-size="21" style="fill:#66ccff">GET /up</text></g>
+</svg>
