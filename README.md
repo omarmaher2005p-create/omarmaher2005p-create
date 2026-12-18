@@ -1,33 +1,12 @@
 <p align="center">
-  <img src="./pipeline.svg" width="100%" alt="Omar Sherif — DevOps student. Test, build, then check the running container on /up." />
+  <img src="./pipeline.svg?portrait=ankara" width="100%" alt="Omar Sherif — DevOps Engineer in Ankara, Türkiye" />
 </p>
 
+<h3 align="center">Software Engineering Student at OSTİM Technical University</h3>
+<p align="center">Ankara, Türkiye</p>
+
+<h3 align="center">DevOps Skills</h3>
 <p align="center">
-  <strong>I</strong>
+  <img src="https://skillicons.dev/icons?i=linux,bash,git,docker,kubernetes,aws&amp;theme=dark" width="360" alt="Linux, Bash, Git, Docker, Kubernetes and AWS" />
 </p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/omersherif404">LinkedIn ↗</a> &nbsp; · &nbsp;
-  <a href="https://github.com/omarmaher2005p-create/openwa-docker-deployment">OpenWA deployment guide ↗</a>
-</p>
-
-## My toolkit
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,bash,git,githubactions,docker,php,laravel,mysql&amp;theme=dark" width="470" alt="Linux, Bash, Git, GitHub Actions, Docker, PHP, Laravel and MySQL" />
-</p>
-
-<p align="center">Currently learning &nbsp; <code>Kubernetes</code> &nbsp; <code>AWS</code></p>
-
-## Laravel CI in practice
-
-On a team project, I built a GitHub Actions workflow that runs PHPUnit with SQLite, builds a Docker image, then checks for HTTP 200 on `/up`.
-
-| 🧪 Testing | ⚡ Docker builds | 💚 Container health |
-| :--- | :--- | :--- |
-| **53 / 53 passed** | **80s → 48s** | **HTTP 200** |
-| Restoring missing seeders fixed 24 failing feature tests locally. | The Docker job took 40% less time in a warm-cache run with Buildx. | A retry loop gives Apache time to start and captures logs if the check fails. |
-
-## [OpenWA on Docker Compose ↗](https://github.com/omarmaher2005p-create/openwa-docker-deployment)
-
-I documented how to run the OpenWA WhatsApp API Gateway with Docker Compose and troubleshoot deployment issues.
+<p align="center">Linux · Bash · Git · Docker &nbsp; | &nbsp; Learning Kubernetes and AWS</p>
