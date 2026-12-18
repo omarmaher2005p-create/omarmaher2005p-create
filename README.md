@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>I build CI pipelines and test what happens after the container starts.</strong>
+  <strong>I</strong>
 </p>
 
 <p align="center">
