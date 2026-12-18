@@ -8,4 +8,4 @@
 - 💻 I’m **Omar Sherif**, a **DevOps Engineer** focused on Linux and container automation.
 - ⚙️ I use **Bash**, **Git** and **Docker** to automate everyday development tasks.
 - 🚀 I’m learning how to run applications on **Kubernetes** and **AWS**.
-- 📫 Connect with me on [**LinkedIn**](https://www.linkedin.com/in/omersherif404).
+- 📫 Connect with me on omarmaher2005p@gmail.com.
