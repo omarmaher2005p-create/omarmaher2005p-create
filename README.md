@@ -1,4 +1,4 @@
-\
+
 ### About Me
 
 -  I study **Software Engineering** at **OSTİM Technical University** in Ankara, Türkiye.
